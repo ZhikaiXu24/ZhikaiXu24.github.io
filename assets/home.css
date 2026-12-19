@@ -345,11 +345,6 @@ strong {
   transform: scale(1.015);
 }
 
-.paper-preview.das-preview {
-  background: white;
-  padding-top: 22px;
-}
-
 .paper-preview.tarsphere-preview img,
 .paper-preview.das-preview img {
   object-fit: contain;
