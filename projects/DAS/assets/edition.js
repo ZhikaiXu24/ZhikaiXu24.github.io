@@ -21,7 +21,7 @@
   popup.addEventListener('close',()=>{content.replaceChildren();extras.replaceChildren()})
   const newTab=(href,label)=>'<a class="pill" target="_blank" rel="noopener" href="'+esc(href)+'">'+label+icon('external')+'</a>'
   document.querySelectorAll('[data-figure]').forEach(btn=>btn.onclick=()=>{
-    const src='assets/'+btn.dataset.figure+'.webp'
+    const src=btn.querySelector('img').getAttribute('src')
     dialog('Method overview','figure','<div class="magnify"><button aria-label="Toggle zoom"><img src="'+src+'" alt="DAS overview"></button></div>',newTab(src,'Full size'))
     $('.magnify button').onclick=()=>$('.magnify').classList.toggle('zoom')
   })
